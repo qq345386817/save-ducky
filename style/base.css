@@ -273,6 +273,17 @@ input:focus-visible {
   box-shadow: 0 8px 18px rgba(11, 18, 32, 0.22);
 }
 
+.nav-cta .apple-glyph {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  transform: translateY(-0.5px);
+}
+
+.pond-cta-row {
+  margin-top: 22px;
+}
+
 /* ---------- Shared Typography, Eyebrows, Buttons & Keycaps ---------- */
 .eyebrow {
   display: inline-flex;
